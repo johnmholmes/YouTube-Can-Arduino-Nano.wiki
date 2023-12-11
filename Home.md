@@ -1,7 +1,46 @@
 # Welcome to the Arduino Can Bus Introduction wiki!
 
-I plan to use this wiki to see what it offers over the normal readme.md I have been using.
+This has become a fantastic and engaging retirement project! Learning programming and using Arduino for model railway control is a creative and rewarding endeavour. 
 
-The basic setup of the can module used MCP2515
-![Screenshot 2023-12-10 041615](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/5b985b32-44bf-4203-8228-9f2e1a141c14)
+Here's a step-by-step guide to help you get started to:
+
+### 1. Learn the Basics of Arduino Programming:
+   - Start with the basics of programming in Arduino. Websites like Arduino's official site, Arduino.cc, offer beginner-friendly tutorials and documentation.
+   - Understand the basic syntax, data types, variables, and control structures.
+
+### 2. Set Up Your Arduino Environment:
+   - Download and install the Arduino IDE (Integrated Development Environment) on your computer.
+   - Familiarize yourself with the IDE, including how to write, compile, and upload code to your Arduino board.
+
+### 3. Explore Arduino Libraries:
+   - Libraries provide pre-written code that can be easily incorporated into your projects. Explore libraries relevant to model railway control, sensors, and communication protocols.
+
+### 4. Understand Electronics:
+   - Learn the basics of electronics, especially relating to model railway control.
+   - Understand how to connect different components, read schematics, and troubleshoot electronic circuits.
+
+### 5. Choose a Communication Protocol:
+   - Research and choose a communication protocol suitable for your model railway control. Common protocols include MQTT, Bluetooth, and Wi-Fi.
+   - Look into existing projects on GitHub for inspiration and code snippets.
+
+### 6. Start Small:
+   - Begin with a simple project, like controlling a single train or turnouts using your Arduino board.
+   - Document your progress and code on GitHub. This will not only help you track your work but also allow others to benefit from your experience.
+
+### 7. Expand Your Project:
+   - Gradually expand your project by adding more features, such as multiple trains, automation, or interaction with sensors.
+   - Keep documenting your progress, challenges faced, and solutions found.
+
+### 8. Join Online Communities:
+   - Engage with Arduino and model railway communities online. Websites like Arduino Forum, Reddit's r/modeltrains, or specialized forums can provide support, advice, and inspiration.
+
+### 9. GitHub for Version Control:
+   - Continue using GitHub for version control. It's an excellent habit, especially if you plan to collaborate with others or want to revisit your project in the future.
+
+### 10. Explore Advanced Topics:
+   - As you become more comfortable, explore more advanced topics like asynchronous programming, advanced sensor integration, or creating a graphical user interface for control.
+
+Remember, the key is to enjoy the learning process and have fun with your project. If you encounter challenges, don't hesitate to seek help from the community, and continue to document your journey. Happy coding!
+
+
 
