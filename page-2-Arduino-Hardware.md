@@ -1,4 +1,4 @@
-# Arduino Can Bus Introduction
+# Arduino Nano Clone
 
 To follow along with the series of video from my YouTube channel
 
