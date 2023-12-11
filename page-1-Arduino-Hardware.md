@@ -17,3 +17,5 @@ you will need to have a number of components.
 - The Mcp2515 module will require the use of 5 gpio pins to work.
 
 - You may find you need to  change the boot loader setting in the Arduino I D E to be able to upload to them.
+
+Shield page 
