@@ -1,6 +1,6 @@
 # So for the Arduino Can Bus Introduction
 
-To follow along with the series of video from my YouTube channel `https://www.youtube.com/channel/UCn2oLJrPsTWksH5S2Qy2N7g`
+To follow along with the series of video from my YouTube channel https://www.youtube.com/channel/UCn2oLJrPsTWksH5S2Qy2N7g
 
 you will need to have a number of components.
 
