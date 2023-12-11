@@ -1,4 +1,4 @@
-# So for the Arduino Can Bus Introduction
+# Arduino Can Bus Introduction
 
 To follow along with the series of video from my YouTube channel
 
