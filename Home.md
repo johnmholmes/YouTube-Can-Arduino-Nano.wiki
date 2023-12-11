@@ -1,5 +1,7 @@
 # Welcome to the Arduino Can Bus Introduction wiki!
 
+### Introduction
+
 This has become a fantastic and engaging retirement project! Learning programming and using Arduino Can Bus for model railway control. It is a creative and rewarding endeavour, here are some of the key learning stages if you are new to Arduino's.
 
 ### 1. Learn the Basics of Arduino Programming:
