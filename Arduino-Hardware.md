@@ -8,4 +8,4 @@ you will need to have a number of components.
 
 ![download](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/5fa96521-42f9-445d-a998-722ea60747c6)
 
-I use a cheap Arduino Nano clone which are available from Ali-express relatively cheaply, yes you will have to wait a weeks or two for delivery, however this hobby is slowly getting very expensive if you go do the commercial routes.
+- I use a cheap Arduino Nano clones which are available from Ali-express relatively cheaply, yes you will have to wait a weeks or two for delivery, however this hobby is slowly getting very expensive if you go do the commercial routes.
