@@ -18,4 +18,4 @@ you will need to have a number of components.
 
 - You may find you need to  change the boot loader setting in the Arduino I D E to be able to upload to them.
 
-Shield page 
+Shield page [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/wiki/Page-2-Arduino-Shield)
