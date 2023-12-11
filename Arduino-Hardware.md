@@ -1,3 +1,9 @@
 # So for the Arduino Can Bus Introduction
 
-I always like to start off with something very simple when starting of with a new project. I have done a lot of other work with Arduinos and other Micro-controllers. This is my first look at using Can Bus for transferring data between multiple units.
+To follow along with the series of video from my YouTube channel https://www.youtube.com/channel/UCn2oLJrPsTWksH5S2Qy2N7g you will need to have a number of components.
+
+### An Arduino Nano
+
+![download](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/5fa96521-42f9-445d-a998-722ea60747c6)
+
+I use a cheap Arduino Nano clone which are available from Ali-express relatively cheaply, yes you will have to wait a weeks or two for delivery, however this hobby is slowly getting very expensive if you go do the commercial routes.
