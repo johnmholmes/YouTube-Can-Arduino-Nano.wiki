@@ -16,6 +16,8 @@ you will need to have a number of components.
 
 - The Mcp2515 module will require the use of 5 gpio pins to work.
 
-- You may find you need to  change the boot loader setting in the Arduino I D E to be able to upload to them.
+- You may find you need to change the boot loader setting in the Arduino I D E to be able to upload to them.
+
+- The pre-solder pins make this very easy o use with an Arduino Nano shield or a bread board for prototyping. 
 
 Shield page [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/wiki/Page-2-Arduino-Shield)
