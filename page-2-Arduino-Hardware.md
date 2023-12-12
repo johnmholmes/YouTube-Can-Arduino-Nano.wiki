@@ -20,4 +20,18 @@ you will need to have a number of components.
 
 - The pre-solder pins make this very easy o use with an Arduino Nano shield or a bread board for prototyping. 
 
+### Arduino Nano Pinouts
+
+![Screenshot 2023-12-12 055743](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/1ac83eaf-62f8-4dff-9f57-1351708290ba)
+
+- Here you can see the Arduino pinout from the official Arduino website.
+
+- Most pins have multiple uses more details can be found in their datasheet [here.](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf)
+
+- See section 5 for the connector pinouts page 9.
+
+- Be careful when working with the GPIO's they have a maximum dc current of 20 milliamps per pin, however there is a total maximum for the whole unit.
+
+
+
 Shield page [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/wiki/Page-2-Arduino-Shield)
