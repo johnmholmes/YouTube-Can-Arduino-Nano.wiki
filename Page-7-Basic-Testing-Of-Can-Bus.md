@@ -38,6 +38,10 @@ The 3rd sketch I wanted to use a button to control the led on the 2nd unit.
 
 ![Screenshot 2023-12-12 135437](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/92bff7db-ca35-41a0-8153-f020274ddf85)
 
+The wiring is similar to the led except it uses the pin 7 to be grounded via the button.
+
+![Screenshot 2023-12-12 140054](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/71adb1c7-bc66-439b-85e7-5f2bbffd14c1)
+
 - This sketch is explained [here.](https://youtu.be/UP8DhyaETAk)
 
 - For this example I added a push button to pin 7 and amended the can_send sketch.
