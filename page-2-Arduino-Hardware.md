@@ -42,6 +42,6 @@ you will need to have a number of components.
 
 - This leaves the following pins free for our desired use 3,4,5,6,7,8,9 plus the 8 analogue A0 to A7. one thing to remember is pins A6 and A7 can only be used for inputs. 
 
-
+This means we do need to find away of connecting the peripherals to these pins, one issue is the lack of GND pins. To get around this I use the readily available Arduino Nano sensor shield. 
 
 ### Shield page [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/wiki/Page-2-Arduino-Shield)
