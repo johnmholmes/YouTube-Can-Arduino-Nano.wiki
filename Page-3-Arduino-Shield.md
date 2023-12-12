@@ -11,3 +11,9 @@ I buy these also from Ali-express the last ones cost me £2 approximately
 - The unit works well with Dupont connectors making this a cheap way of working.
 
 - One word of caution when using peripherals be aware some modules are 3.3 volt tolerant only and the Arduino Nano pins are 5 volts. If working with 3.3 volts you will need to look at some form of voltage dividers.  
+
+### Voltage divider
+
+![Screenshot 2023-12-12 063223](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/c6470ac8-9ca8-42af-a91f-d9eccc2a221c)
+
+- This picture shows one method for doing this or you may need to look at some form of level shifting modules.
