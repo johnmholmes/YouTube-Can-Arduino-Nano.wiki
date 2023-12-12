@@ -49,3 +49,15 @@ The wiring is similar to the led except it uses the pin 7 to be grounded via the
 - This sketch was written with haste to prove I had understood the basics.
 
 - This showed me a few issues that would need to be worked on.
+
+# The can_button_v2
+
+This is the final sketch in the basic section.
+
+- It uses the same setup as the previous sketch .
+
+- The main changes to the code is we check the last know state of the pin 7 and only send a message if the state has changed.
+
+- With this sketch I was content to move on to more challenging sketches with buttons and led's
+
+
