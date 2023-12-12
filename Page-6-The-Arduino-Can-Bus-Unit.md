@@ -16,7 +16,7 @@ This shows the wires going to the Arduino Nano shield during basic testing of th
 
 ![Screenshot 2023-12-09 060057](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/2530f867-9e1e-4380-b0aa-c501ce420fef)
 
-### Can Bus Cables & Frequencies
+# Can Bus Cables & Frequencies
 
 The Can H and Can L cables need to be a twisted pair, there are standards available for certain applications. 
 
