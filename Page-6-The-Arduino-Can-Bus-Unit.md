@@ -12,7 +12,7 @@ This shows the wires going to the Arduino Nano, Please note the wires can be any
 ![Screenshot 2023-12-09 051044](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/8c069a7f-3197-4331-87eb-2811a0e5c1d2)
 
 ### Dupont connection for the unit.
-This shows the wires going to the Arduino Nano shield.
+This shows the wires going to the Arduino Nano shield during basic testing of the unit.
 
 ![Screenshot 2023-12-09 060057](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/2530f867-9e1e-4380-b0aa-c501ce420fef)
 
