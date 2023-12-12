@@ -38,6 +38,8 @@ The 3rd sketch I wanted to use a button to control the led on the 2nd unit.
 
 ![Screenshot 2023-12-12 135437](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/92bff7db-ca35-41a0-8153-f020274ddf85)
 
+- This sketch is explained [here.](https://youtu.be/UP8DhyaETAk)
+
 - For this example I added a push button to pin 7 and amended the can_send sketch.
 
 - This sketch was written with haste to prove I had understood the basics.
