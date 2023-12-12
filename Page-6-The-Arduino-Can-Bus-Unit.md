@@ -28,3 +28,5 @@ The Can H and Can L cables need to be a twisted pair, there are standards availa
 
 - The baud rate in the sketch I would recommend you use 125kbps rather than the high rate shown
 
+- Different bus shapes are possible but care must be taken to avoid issues.
+
