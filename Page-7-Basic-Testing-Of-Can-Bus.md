@@ -16,7 +16,7 @@ This sketch worked but I knew it was not the best way to to progress the journey
 
 # The can_led sketch
 
-- The sktch is [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/tree/main/can_led)
+- The sketch is [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/tree/main/can_led)
 
 To accompany the send sketch I needed away to show it was working, I also wanted to show this with some visual effects hence the use of a single led.
 
@@ -27,3 +27,9 @@ To accompany the send sketch I needed away to show it was working, I also wanted
 - I tend to use the pre wired leds that come with a suitable resistor fitted, to lower the voltage from the Arduino across the led to a more suitable voltage.
 
 - I explain this sketch in this video [here.](https://youtu.be/QWkKpsVkfYs)
+
+- Again this sketch helped me to get a reasonable understanding of using the Can bus and I knew I needed to improve my coding skills further.
+
+- So just sending a random message was not going to do much for me on a layout. I needed to think of a more suitable example.
+
+# The can_button_v1
