@@ -17,3 +17,9 @@ This sketch worked but I knew it was not the best way to to progress the journey
 ### The can_led sketch
 
 To accompany the send sketch I needed away to show it was working, I also wanted to show this with some visual effects hence the use of a single led.
+
+- Here you can see the wires required for this sketch.
+
+![Screenshot 2023-12-12 120911](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/30a41480-a401-4c40-887c-f6cae5316d77)
+
+- I tend to use the pre wired leds that come with a suitable resistor fitted to lower the voltage from the Arduino across the led to a more suitable voltage.
