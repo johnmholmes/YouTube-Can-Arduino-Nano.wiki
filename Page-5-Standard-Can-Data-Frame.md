@@ -46,9 +46,9 @@ CAN frames are the fundamental units of communication on the CAN bus, and unders
 - In some of the examples I will show you will see me using `sendCANMessage(0x0123, 2, 7, 1);`
 
 this would be represented as 
-
-SOF | ID (0x0123) | RTR (0) | IDE (0) | R0 (0) | Data (7, 1) | CRC | ACK | EOF | IFS
-
+```
+SOF 0 | ID 0000 0001 0010 0011 | RTR (0) | IDE (0) | R0 (0) | Data (7, 1) | CRC | ACK | EOF | IFS
+```
 ### ID (Identifier):
 
 0x0123 is the identifier passed to the function. In binary, it is 0000 0001 0010 0011. Since it's an 11-bit ID, it fits the standard CAN frame ID structure.
