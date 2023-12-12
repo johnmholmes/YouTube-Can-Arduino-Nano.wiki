@@ -24,6 +24,6 @@ To accompany the send sketch I needed away to show it was working, I also wanted
 
 ![Screenshot 2023-12-12 120911](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/30a41480-a401-4c40-887c-f6cae5316d77)
 
-- I tend to use the pre wired leds that come with a suitable resistor fitted to lower the voltage from the Arduino across the led to a more suitable voltage.
+- I tend to use the pre wired leds that come with a suitable resistor fitted, to lower the voltage from the Arduino across the led to a more suitable voltage.
 
 - I explain this sketch in this video [here.](https://youtu.be/QWkKpsVkfYs)
