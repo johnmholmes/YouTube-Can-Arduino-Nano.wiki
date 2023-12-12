@@ -30,7 +30,7 @@ you will need to have a number of components.
 
 - See section 5 for the connector pinouts page 9.
 
-- Be careful when working with the GPIO's they have a maximum dc current of 20 milliamps per pin, however there is a total maximum for the whole unit.
+- Be careful when working with the GPIO's they have a maximum dc current of 20 milliamps per pin, however there is a total maximum which is suggested as 200 milliamps for the whole unit.
 
 
 
