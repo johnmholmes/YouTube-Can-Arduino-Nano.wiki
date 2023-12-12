@@ -32,6 +32,16 @@ you will need to have a number of components.
 
 - Be careful when working with the GPIO's they have a maximum dc current of 20 milliamps per pin, however there is a total maximum which is suggested as 200 milliamps for the whole unit.
 
+- For are experiments we will be using the USB lead to work with the Arduino IDE for serial print messages for debugging the sketches and to see what is happening. By doing this it does mean we can not use pins 0 RX and pin 1 TX
+
+- We will also be using pin 2 for the interrupts used for Can messages received.
+
+- We will be using Pin 10 for the Serial Peripheral Interface (SPI).
+
+- Final the MCP2515 module requires pins 11,12,and 13 as well as a 5 volt and 0 volts(GND) to work.
+
+- This leaves the following pins free for our desired use 3,4,5,6,7,8,9 plus the 8 analogue A0 to A7. one thing to remember is pins A6 and A7 can only be used for inputs. 
+
 
 
 ### Shield page [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/wiki/Page-2-Arduino-Shield)
