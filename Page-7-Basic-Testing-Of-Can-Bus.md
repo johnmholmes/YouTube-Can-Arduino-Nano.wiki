@@ -33,3 +33,13 @@ To accompany the send sketch I needed away to show it was working, I also wanted
 - So just sending a random message was not going to do much for me on a layout. I needed to think of a more suitable example.
 
 # The can_button_v1
+
+The 3rd sketch I wanted to use a button to control the led on the 2nd unit.
+
+![Screenshot 2023-12-12 135437](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/92bff7db-ca35-41a0-8153-f020274ddf85)
+
+- For this example I added a push button to pin 7 and amended the can_send sketch.
+
+- This sketch was written with haste to prove I had understood the basics.
+
+- This showed me a few issues that would need to be worked on.
