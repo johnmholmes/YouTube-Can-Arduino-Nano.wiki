@@ -16,4 +16,4 @@ I buy these also from Ali-express the last ones cost me £2 approximately
 
 ![Screenshot 2023-12-12 063223](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/c6470ac8-9ca8-42af-a91f-d9eccc2a221c)
 
-- This picture shows one method for doing this or you may need to look at some form of level shifting modules.
+- This picture shows one method for doing this.
