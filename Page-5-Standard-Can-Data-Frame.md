@@ -42,3 +42,25 @@ SOF | ID (11 bits) | RTR | IDE | R0 | Data (0-8 bytes) | CRC (15 bits) | ACK | E
 It's worth noting that Extended CAN Frames have a different structure, supporting 29-bit message identifiers and a longer data field. The structure of Extended Frames is similar to Standard Frames but with some differences in the identifier field and additional control bits.
 
 CAN frames are the fundamental units of communication on the CAN bus, and understanding their structure is crucial for developing applications that involve CAN communication.
+
+- In some of the examples I will show you will see me using `sendCANMessage(0x0123, 2, 7, 1);`
+
+this would be represented as 
+
+SOF | ID (0x0123) | RTR (0) | IDE (0) | R0 (0) | Data (7, 1) | CRC | ACK | EOF | IFS
+
+### ID (Identifier):
+
+0x0123 is the identifier passed to the function. In binary, it is 0000 0001 0010 0011. Since it's an 11-bit ID, it fits the standard CAN frame ID structure.
+
+R### TR (Remote Transmission Request):
+
+The second parameter, 2, is the data length. In CAN, a data frame is being sent because the data length is greater than 0. Therefore, the RTR bit in the CAN frame will be dominant (0).
+
+### Data Field:
+
+The remaining parameters, 7 and 1, are the data bytes being sent. So, the data field in the CAN frame will contain these bytes.
+Putting it all together, the CAN frame corresponding to the sendCANMessage(0x0123, 2, 7, 1); function call would look something like this:
+
+
+Note: This is a simplified representation, and the actual CRC calculation and formatting may vary based on the specific implementation and library used for CAN communication in your Arduino project. Additionally, the ACK slot may involve acknowledgment bits from other nodes on the bus, indicating the successful reception of the message.
