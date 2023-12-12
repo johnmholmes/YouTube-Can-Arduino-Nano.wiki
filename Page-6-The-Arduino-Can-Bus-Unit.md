@@ -16,3 +16,15 @@ This shows the wires going to the Arduino Nano shield during basic testing of th
 
 ![Screenshot 2023-12-09 060057](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/2530f867-9e1e-4380-b0aa-c501ce420fef)
 
+### Can Bus Cables & Frequencies
+
+The Can H and Can l cables need to be a twisted pair, there are standards available for certain applications. 
+
+- This get explained in this video [here.](https://youtu.be/fLdaum8oW4s)
+
+- However for a model railway layout you do not need shielded cabling, and you do not need heavy gauge wires. The maximum bus length is about 500 meters.
+
+- The Can mcp2525 module that I am using uses a crystal of 8 megahertz and this needs to be set in the relevant sketches. 
+
+- The baud rate in the sketch I would recommend you use 125kbps rather than the high rate shown
+
