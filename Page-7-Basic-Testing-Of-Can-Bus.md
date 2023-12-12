@@ -15,3 +15,5 @@ Having never used Can Bus I wanted to keep things a simple as possible. So the f
 This sketch worked but I knew it was not the best way to to progress the journey.
 
 ### The can_led sketch
+
+To accompany the send sketch I needed away to show it was working, I also wanted to show this with some visual effects hence the use of a single led.
