@@ -18,7 +18,7 @@ This shows the wires going to the Arduino Nano shield during basic testing of th
 
 ### Can Bus Cables & Frequencies
 
-The Can H and Can l cables need to be a twisted pair, there are standards available for certain applications. 
+The Can H and Can L cables need to be a twisted pair, there are standards available for certain applications. 
 
 - This get explained in this video [here.](https://youtu.be/fLdaum8oW4s)
 
