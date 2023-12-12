@@ -2,7 +2,7 @@
 
 ### Introduction
 
-This has become a fantastic and engaging retirement project for the end of 2023 and onwards. Learning to program and use the Arduino Can Bus, for model railway control. It is a creative and rewarding endeavour, here are some of the key learning stages if you are new to Arduino's.
+This has become a fantastic and engaging retirement project for the end of 2023 and onwards. Learning to program and use the Arduino Can Bus, for model railway control. It is a creative and rewarding endeavour, here are some of the key learning stages if you are new to Arduino's. The use of Github Wiki makes it easy to document.
 
 ### 1. Learn the Basics of Arduino Programming:
    - Start with the basics of programming in Arduino. Websites like Arduino's official site, Arduino.cc, offer beginner-friendly tutorials and documentation.
