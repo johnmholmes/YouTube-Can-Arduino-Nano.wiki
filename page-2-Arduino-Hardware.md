@@ -44,4 +44,6 @@ you will need to have a number of components.
 
 This means we do need to find away of connecting the peripherals to these pins, one issue is the lack of GND pins. To get around this I use the readily available Arduino Nano sensor shield. 
 
-### Shield page [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/wiki/Page-2-Arduino-Shield) This will show more details required for the projects.
+### Shield page [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/wiki/Page-2-Arduino-Shield) 
+
+This will show more details required for the projects.
