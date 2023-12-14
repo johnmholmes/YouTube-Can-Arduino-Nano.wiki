@@ -100,7 +100,7 @@ Explanation.
 
    The interrupt is triggered on the falling edge, which means it will be triggered when the signal transitions from high to low.
 
-#### sendMessage() 
+### SendMessage Function
 
 ![void sendMessage](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/64575530-bc20-4942-8d3f-54a77cdd3f8b)
 
