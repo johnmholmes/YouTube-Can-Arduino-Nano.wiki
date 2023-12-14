@@ -82,19 +82,7 @@ Explanation.
 
    This line sets up the specified pin (BUTTON_PIN, which is pin 7) as an input with a pull-up resistor enabled. The INPUT_PULLUP option activates the internal pull-up resistor on the pin.
 
-- MCP2515 Initialization.
-
-   if (CAN.begin(MCP_ANY, CAN_500KBPS, MCP_8MHZ) == CAN_OK) {
-   
-   Serial.println("MCP2515 Initialized Successfully!");
-
-   CAN.setMode(MCP_NORMAL);
-
-   } else {
-
-   Serial.println("Error Initializing MCP2515...");
- 
-   while (1);
+- Initialization MCP2515.
 
    This block initializes the MCP2515 CAN controller using the CAN.begin function from the MCP_CAN library.
 
