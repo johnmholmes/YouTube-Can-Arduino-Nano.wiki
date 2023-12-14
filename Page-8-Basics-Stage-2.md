@@ -6,8 +6,12 @@ This was covered in video number 6 in the series on YouTube [here.](https://yout
 
 ### The wiring diagram
 
+This show the pins used for the button to take the pins from 5 volts to ground.
+
 ![Screenshot 2023-11-30 030850](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/44839d6b-9ceb-44c5-827d-98cda79d8e2d)
 
 ### Message as sent out on the bus
+
+Here if you look at the serial monitor you can see the messages the unit sends out onto the bus.
 
 ![Screenshot 2023-11-29 080228](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/2a249229-18eb-40e9-a0bc-903fdec742a2)
