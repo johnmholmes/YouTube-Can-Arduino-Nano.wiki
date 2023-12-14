@@ -64,23 +64,25 @@ This is the final sketch in the basic section.
 
 - With this sketch I was content to move on to more challenging sketches with buttons and led's
 
-### Void setup
+### Void setup Function
 
 ![void setup](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/65135323-77c3-48f6-819b-0c4a34e86adb)
 
-1. Serial Communication Initialization.
+Explanation.
+
+- Serial Communication Initialization.
 
    Serial.begin(115200);
 
    This line initializes serial communication with a baud rate of 115,200 bps. It allows you to communicate with the Arduino through the Serial Monitor.
 
-2. Pin Mode Setup.
+- Pin Mode Setup.
 
    pinMode(BUTTON_PIN, INPUT_PULLUP);
 
    This line sets up the specified pin (BUTTON_PIN, which is pin 7) as an input with a pull-up resistor enabled. The INPUT_PULLUP option activates the internal pull-up resistor on the pin.
 
-3. MCP2515 Initialization.
+- MCP2515 Initialization.
 
    if (CAN.begin(MCP_ANY, CAN_500KBPS, MCP_8MHZ) == CAN_OK) {
    
@@ -102,7 +104,7 @@ This is the final sketch in the basic section.
 
    If initialization fails, it prints an error message and enters an infinite loop (while (1);), effectively stopping the program.
 
-4. Interrupt Setup.
+- Interrupt Setup.
 
    attachInterrupt(digitalPinToInterrupt(CAN_INT_PIN), receiveISR, FALLING);
 
