@@ -99,3 +99,19 @@ Explanation.
    This line attaches an interrupt to the specified pin (CAN_INT_PIN, which is pin 2) with the receiveISR function as the interrupt service routine (ISR).
 
    The interrupt is triggered on the falling edge, which means it will be triggered when the signal transitions from high to low.
+
+#### sendMessage() 
+
+![void sendMessage](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/64575530-bc20-4942-8d3f-54a77cdd3f8b)
+
+Explanation.
+
+= Function Signiture.
+
+   void sendMessage(const char* message) {
+
+   void: The function does not return any value.
+
+   sendMessage: The name of the function.
+
+   const char* message: The function takes a parameter named message, which is a pointer to a constant character (a string).
