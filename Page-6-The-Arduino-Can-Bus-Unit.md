@@ -26,7 +26,7 @@ The Can H and Can L cables need to be a twisted pair, there are standards availa
 
 - The Can mcp2525 module that I am using uses a crystal of 8 megahertz and this needs to be set in the relevant sketches. 
 
-- The baud rate in the sketch I would recommend you use 125kbps rather than the higher rate shown
+- The baud rate in the sketch I would recommend you use 125kbps rather than the higher rate shown in the video.
 
 - Different bus shapes are possible but care must be taken to avoid issues.
 
