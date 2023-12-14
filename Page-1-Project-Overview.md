@@ -6,6 +6,8 @@ I was also aware of a system that used Can Bus with a protocol called CBUS®. Th
 
 The Controller Area Network (CAN) bus is a widely used communication protocol in the field of embedded systems, and Arduino platforms can leverage it for various advantages in data transfer. Here's an introduction to the advantages of using an Arduino CAN bus for data transfer:
 
+I will be using the YouTube series along side of this wiki to improve my knowledge and share it with you.
+
 1. **High Reliability:**
    - CAN bus is known for its high reliability and robustness. It was originally developed for the automotive industry where reliability is crucial. It uses a differential signalling mechanism that helps in noise immunity, ensuring accurate and error-free data transmission.
 
