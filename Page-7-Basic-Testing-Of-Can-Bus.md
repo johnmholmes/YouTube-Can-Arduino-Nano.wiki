@@ -151,6 +151,7 @@ Explanation.
 - Print to Serial Monitor.
 
    Serial.print("Message Sent: ");
+
    Serial.println(message);
 
    These lines print a confirmation message to the Serial Monitor indicating that the message has been sent.
