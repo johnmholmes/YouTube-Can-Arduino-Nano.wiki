@@ -106,7 +106,7 @@ Explanation.
 
 Explanation.
 
-= Function Signiture.
+- Function Signiture.
 
    void sendMessage(const char* message) {
 
@@ -115,3 +115,44 @@ Explanation.
    sendMessage: The name of the function.
 
    const char* message: The function takes a parameter named message, which is a pointer to a constant character (a string).
+
+- Initalise Buffer.
+
+   byte msg[16] = {0};
+
+   This line declares an array of 16 bytes named msg and initializes all elements to zero.
+
+-  Copy Message to Buffer.
+
+   strncpy((char*)msg, message, 16);
+
+   strncpy is a function that copies characters from one string to another.
+
+   In this case, it copies characters from the message parameter (which is a C-style string) to the msg buffer.
+
+   The (char*) cast is used to convert the msg buffer from byte to char type, as strncpy works with char arrays.
+
+- Create CAN Message and Send.
+
+   CAN.sendMsgBuf(0x123, 0, 2, msg);
+
+   CAN.sendMsgBuf is a function from the MCP_CAN library that sends a message on the CAN bus.
+
+   It takes four arguments:
+
+   0x123: The message ID (arbitrary in this example; you can replace it with your desired ID).
+
+   0: The message object (use 0 for standard messages).
+
+   2: The length of the data in bytes (assuming "on" or "off" is a 2/3-character message).
+
+   msg: The data buffer containing the message.
+
+- Print to Serial Monitor.
+
+   Serial.print("Message Sent: ");
+   Serial.println(message);
+
+   These lines print a confirmation message to the Serial Monitor indicating that the message has been sent.
+
+   It prints both the static text "Message Sent: " and the actual message passed as the parameter (message).
