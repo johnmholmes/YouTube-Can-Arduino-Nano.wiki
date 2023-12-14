@@ -84,7 +84,7 @@ Explanation.
 
 - Initialization MCP2515.
 
-   This block initializes the MCP2515 CAN controller using the CAN.begin function from the MCP_CAN library.
+   This block of code initializes the MCP2515 CAN controller using the CAN.begin function from the MCP_CAN library.
 
    It specifies the operation mode (MCP_ANY allows the library to automatically detect the mode), the baud rate (CAN_500KBPS), and the crystal frequency (MCP_8MHZ).
 
