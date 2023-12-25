@@ -1,4 +1,4 @@
-# 2 button Producer unit.
+# can_button_v1 2 button Producer unit.
 
 Once I had seen the basic sketches in action the next stage was to make the unit do more useful thing. So I created the next sketch a 2 button producer unit. this built on the previous knowledge learnt. This had the buttons on pins 6, and 7.
 
@@ -15,3 +15,5 @@ This show the pins used for the button to take the pins from 5 volts to ground.
 Here if you look at the serial monitor you can see the messages the unit sends out onto the bus.
 
 ![Screenshot 2023-11-29 080228](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/2a249229-18eb-40e9-a0bc-903fdec742a2)
+
+### Use with the can_led2 sketch to see the results.
