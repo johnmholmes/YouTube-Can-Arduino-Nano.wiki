@@ -17,3 +17,5 @@ Here if you look at the serial monitor you can see the messages the unit sends o
 ![Screenshot 2023-11-29 080228](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/2a249229-18eb-40e9-a0bc-903fdec742a2)
 
 ### Use with the can_led2 sketch to see the results.
+
+This is a simple sketch which I covered in this video https://youtu.be/Bwbq02Fw1-k
