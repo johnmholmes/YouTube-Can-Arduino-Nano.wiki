@@ -64,3 +64,7 @@ Putting it all together, the CAN frame corresponding to the sendCANMessage(0x012
 
 
 Note: This is a simplified representation, and the actual CRC calculation and formatting may vary based on the specific implementation and library used for CAN communication in your Arduino project. Additionally, the ACK slot may involve acknowledgment bits from other nodes on the bus, indicating the successful reception of the message.
+
+### Can Arbitration
+
+This is covered in this video https://youtu.be/fJrD0e44Bxg
