@@ -47,3 +47,13 @@ lines 99 to 102, this is checking for changes in the state of PIN_3, and if a ch
 lines 104 to 162 does the same for all the other pins setup in the sketch.
 
 line 164 adds a short delay of 50 milliseconds before the next loop around the void loop function.
+
+### Send sate function.
+
+The sendState function encapsulates the process of formatting and sending a CAN message containing information about the state of a specific pin, and it provides feedback through the Serial Monitor for confirmation.
+
+
+
+
+
+
