@@ -1,3 +1,5 @@
 # 13inputCan Sketch
 
-work in progress
+Welcome to the 11th installment of the Arduino CAN bus series. In today's session, I'll be demonstrating a straightforward sketch for the Arduino Nano, expanding its capabilities to offer 13 inputs. These inputs can be utilized for various applications such as creating a mimic panel or interfacing with other input devices.
+
+This particular Arduino Nano will function as a producer node with a designated high priority on the bus. To achieve this, I've assigned it a Can ID of 001. Among the Nano's pins, A0 and A1 are exclusively reserved for analogue input, but for this project, we'll focus on the digital capabilities, utilizing pins set to either 1 or 0. Additionally, pins 0 and 1 serve the dual purpose of being the RX and TX for USB communication. In this setup, we'll be concentrating solely on the simple digital side of these pins.
