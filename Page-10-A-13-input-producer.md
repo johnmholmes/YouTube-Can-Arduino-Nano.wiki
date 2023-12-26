@@ -38,7 +38,7 @@ lines 76 to 79 If the initialization of the MCP2515 fails, the program enters th
 
 line 81, This line attachs, an interrupt to the specified pin (CAN_INT_PIN). The interrupt is set to trigger the receiveISR function on a falling edge. While this sketch is primarily focused on producing messages, this line suggests a setup for receiving can messages via an interrupt, allowing for potential future expansion or modifications in functionality.
 
-### void loop function
+### Void loop function
 
 These lines create variables (state3 to state15) and assign the digital state of the corresponding pins (PIN_3 to PIN_15) to each variable. These states represent whether the pins are at a HIGH (5V) or LOW (0V) level. This information is crucial for further processing and decision-making within the loop based on the states of these input pins.
 
@@ -48,7 +48,7 @@ lines 104 to 162 does the same for all the other pins setup in the sketch.
 
 line 164 adds a short delay of 50 milliseconds before the next loop around the void loop function.
 
-### Send sate function.
+### Void Send sate function.
 
 The sendState function encapsulates the process of formatting and sending a CAN message containing information about the state of a specific pin, and it provides feedback through the Serial Monitor for confirmation.
 
