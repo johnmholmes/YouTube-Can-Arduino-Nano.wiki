@@ -20,5 +20,5 @@ On line 36, we specify the configuration for the `mcp_can` library, indicating t
 
 Lines 38 to 50 are dedicated to establishing global variables to record the previous states of the inputs. In this setup, these variables are initialized to a high state. This is intentional, as we plan to leverage the Arduino's internal weak pull-up resistors to maintain the pins at 5 volts until they are grounded to 0 volts by the toggle switch connected to them. This approach ensures a stable and predictable state for the inputs.
 
-# Void setup function
+### Void setup function
 
