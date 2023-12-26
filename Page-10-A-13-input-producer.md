@@ -52,6 +52,8 @@ line 164 adds a short delay of 50 milliseconds before the next loop around the v
 
 The sendState function encapsulates the process of formatting and sending a CAN message containing information about the state of a specific pin, and it provides feedback through the Serial Monitor for confirmation.
 
+Line 179 is not used in this sketch as we are only a producer node.
+
 
 
 
