@@ -6,7 +6,11 @@ This particular Arduino Nano will function as a producer node with a designated 
 
 For turnout control, toggle switches are ideal. In the accompanying image, the mimic panel is employed for configuring routes and controlling various consumer nodes. Stay tuned, as I'll be sharing a forthcoming sketch specifically designed for turnout control in the next few days. This sketch will seamlessly integrate with toggle switches, offering an intuitive and efficient solution for managing turnouts in your project.
 
+### Libraries
+
 Within the sketch, you'll find familiar libraries included, as seen in previous examples. On line 18, there's a global variable declared of type unsigned int, named 'can_id,' with a value set to 0x001. This value corresponds to the CAN ID assigned to this particular node. If you were to introduce a second node to the bus, dedicated solely to inputs, you could modify its ID to, for instance, 0x002.
+
+### Setting up global variables
 
 On line 20, a global variable of type `const int` is established with the name 'SPI_CS_PIN,' and its value is set to correspond to pin 10 on the Arduino Nano. Meanwhile, on line 21, a variable is configured for the interrupt, anticipating the reception of CAN messages on the bus. However, it's worth noting that for this particular sketch, where we are solely producing messages and not actively receiving them, the interrupt setup is not essential.
 
@@ -15,3 +19,6 @@ Lines 22 to 34 are dedicated to setting up variables for the different Arduino p
 On line 36, we specify the configuration for the `mcp_can` library, indicating that we are using pin 10 as the CAN select for the MCP2515 module.
 
 Lines 38 to 50 are dedicated to establishing global variables to record the previous states of the inputs. In this setup, these variables are initialized to a high state. This is intentional, as we plan to leverage the Arduino's internal weak pull-up resistors to maintain the pins at 5 volts until they are grounded to 0 volts by the toggle switch connected to them. This approach ensures a stable and predictable state for the inputs.
+
+# Void setup function
+
