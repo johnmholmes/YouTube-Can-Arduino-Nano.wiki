@@ -27,3 +27,12 @@ In the `void setup` function, we initialize the serial communication for the Ser
 The subsequent three lines (lines 52 to 54) are included to provide information about the loaded code on the Arduino, serving as a helpful reference. This will be printed out if you plug in a usb and have the Arduino I d e open.
 
 Lines 59 to 71 are dedicated to setting up the pins designated for input, along with configuring the pull-up resistors. This section ensures proper initialization of the pins and establishes the necessary pull-up conditions for the toggle switches connected to these inputs.
+
+line 73 the if statement, if (CAN.begin(MCP_ANY, CAN_125KBPS, MCP_8MHZ) == CAN_OK) {: This line initiates the communication with the MCP2515 module. The parameters passed include the mode (MCP_ANY to auto-detect the mode), the baud rate (CAN_125KBPS), and the oscillator frequency (MCP_8MHZ). If the initialization is successful (indicated by CAN_OK), it proceeds to the next steps.
+
+line 74 if the MCP2515 initialization is successful, a message is printed to the Serial Monitor indicating successful initialization.
+
+line 75 The CAN controller mode is set to normal operation. This is essential for the controller to start interacting on the can bus.
+
+lines 76 to 79 If the initialization of the MCP2515 fails, the program enters the else block. An error message is printed to the Serial Monitor indicating the failure to initialize the MCP2515. In the case of an error, the program enters an infinite loop, effectively halting further execution.
+
