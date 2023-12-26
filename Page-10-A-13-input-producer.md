@@ -55,7 +55,9 @@ The sendState function encapsulates the process of formatting and sending a CAN 
 Line 179 is not used in this sketch as we are only a producer node.
 
 
+# Wiring required
 
+Note 1 common ground wire will do from the switches even though I have shown all switches ground wire.
 
-
+![Screenshot 2023-12-26 204108](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/48a6f032-d9ed-42ad-b308-602259e940ee)
 
