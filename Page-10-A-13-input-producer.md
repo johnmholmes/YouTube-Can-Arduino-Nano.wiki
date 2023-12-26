@@ -9,3 +9,5 @@ For turnout control, toggle switches are ideal. In the accompanying image, the m
 Within the sketch, you'll find familiar libraries included, as seen in previous examples. On line 18, there's a global variable declared of type unsigned int, named 'can_id,' with a value set to 0x001. This value corresponds to the CAN ID assigned to this particular node. If you were to introduce a second node to the bus, dedicated solely to inputs, you could modify its ID to, for instance, 0x002.
 
 On line 20, a global variable of type `const int` is established with the name 'SPI_CS_PIN,' and its value is set to correspond to pin 10 on the Arduino Nano. Meanwhile, on line 21, a variable is configured for the interrupt, anticipating the reception of CAN messages on the bus. However, it's worth noting that for this particular sketch, where we are solely producing messages and not actively receiving them, the interrupt setup is not essential.
+
+Lines 22 to 34 are dedicated to setting up variables for the different Arduino pins designated for input use. These variables will be employed in the subsequent sections of the sketch for handling various input functionalities.
