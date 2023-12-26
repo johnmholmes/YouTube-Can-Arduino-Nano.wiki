@@ -54,6 +54,11 @@ The sendState function encapsulates the process of formatting and sending a CAN 
 
 Line 179 is not used in this sketch as we are only a producer node.
 
+### Serial monitor
+
+Here you can see the messages on the serial monitor.
+
+![Screenshot 2023-12-26 153856](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano/assets/60571002/15cad100-d239-485c-83fd-85eb8425f78b)
 
 # Wiring required
 
