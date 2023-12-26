@@ -22,3 +22,8 @@ Lines 38 to 50 are dedicated to establishing global variables to record the prev
 
 ### Void setup function
 
+In the `void setup` function, we initialize the serial communication for the Serial Monitor with `Serial.begin(115200)`. This is primarily utilized for debugging purposes.
+
+The subsequent three lines (lines 52 to 54) are included to provide information about the loaded code on the Arduino, serving as a helpful reference. This will be printed out if you plug in a usb and have the Arduino I d e open.
+
+Lines 59 to 71 are dedicated to setting up the pins designated for input, along with configuring the pull-up resistors. This section ensures proper initialization of the pins and establishes the necessary pull-up conditions for the toggle switches connected to these inputs.
