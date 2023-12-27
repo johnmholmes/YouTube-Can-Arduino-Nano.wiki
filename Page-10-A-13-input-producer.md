@@ -6,6 +6,8 @@ This particular Arduino Nano will function as a producer node with a designated 
 
 For turnout control, toggle switches are ideal. In the accompanying image, the mimic panel is employed for configuring routes and controlling various consumer nodes. Stay tuned, as I'll be sharing a forthcoming sketch specifically designed for turnout control in the next few days. This sketch will seamlessly integrate with toggle switches, offering an intuitive and efficient solution for managing turnouts in your project.
 
+## The Sketch Explained
+
 ### Libraries
 
 Within the sketch, you'll find familiar libraries included, as seen in previous examples. On line 18, there's a global variable declared of type unsigned int, named 'can_id,' with a value set to 0x001. This value corresponds to the CAN ID assigned to this particular node. If you were to introduce a second node to the bus, dedicated solely to inputs, you could modify its ID to, for instance, 0x002.
