@@ -1,4 +1,9 @@
-# can_button_v1 2 button Producer unit.
+# Basic Stage 2
+
+This section covered 3 different programs 
+
+
+### can_button_v1 2 button Producer unit.
 
 Once I had seen the basic sketches in action the next stage was to make the unit do more useful thing. So I created the next sketch a 2 button producer unit. this built on the previous knowledge learnt. This had the buttons on pins 6, and 7.
 
