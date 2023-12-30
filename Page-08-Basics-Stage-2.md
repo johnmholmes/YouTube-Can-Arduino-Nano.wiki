@@ -1,4 +1,4 @@
-# Basic Stage 2
+# Basic Stage 2 Program Improvements
 
 This section covered 3 different programs 
 
